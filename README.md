@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="app/icon.svg">
-    <img src="public/doctorcv-logo.svg" alt="Doctor CV logo, a stethoscope that spells C and V" height="96">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Qidil/doctorcv/main/app/icon.svg">
+    <img src="https://raw.githubusercontent.com/Qidil/doctorcv/main/public/doctorcv-logo.svg" alt="Doctor CV logo, a stethoscope that spells C and V" height="96">
   </picture>
 </p>
 
