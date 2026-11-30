@@ -186,7 +186,7 @@ dipakai. Sebelum deploy publik:
 | --- | --- |
 | `app/[lang]/` | Landing page dan layout root, dibangun untuk `/en` dan `/id`. Workspace ada di `app/[lang]/app/` (`/en/app`, `/id/app`). |
 | `app/api/analyze/` | Route analisis. |
-| `app/icon.svg`, `public/` | Favicon dan logo (`public/doctorcv-logo.svg`), keduanya SVG biasa. |
+| `app/icon.svg`, `public/` | Favicon dan logo hasil pembersihan dari sumber (`public/doctorcv-logo.svg`), keduanya SVG biasa. |
 | `proxy.ts` | Mengarahkan path tanpa bahasa ke bahasa yang tersimpan, atau ke `/en`. Dites di `proxy.test.ts`. |
 | `components/` | Dashboard dan bagian-bagiannya: unggah, hasil, gambar halaman, pengaturan, riwayat. Landing page ada di `landing/`, dan `brand-logo.tsx` merender logo. |
 | `components/test-utils/` | Helper render tes dan fixture. |

@@ -180,7 +180,7 @@ The app targets Vercel; any Node.js host that runs Next.js 16 should work. Befor
 | --- | --- |
 | `app/[lang]/` | The landing page and the root layout, built for `/en` and `/id`. The workspace is in `app/[lang]/app/` (`/en/app`, `/id/app`). |
 | `app/api/analyze/` | The analysis route. |
-| `app/icon.svg`, `public/` | The favicon and the logo (`public/doctorcv-logo.svg`), both plain SVG. |
+| `app/icon.svg`, `public/` | The favicon and the cleaned source-derived logo (`public/doctorcv-logo.svg`), both plain SVG. |
 | `proxy.ts` | Sends paths without a language to the saved one, or to `/en`. Tested in `proxy.test.ts`. |
 | `components/` | The dashboard and its parts: upload, results, page images, settings, history. The landing page is in `landing/`, and `brand-logo.tsx` renders the logo. |
 | `components/test-utils/` | Test render helpers and fixtures. |

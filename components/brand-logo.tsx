@@ -10,7 +10,7 @@ export function BrandLogo({ className }: { className?: string }) {
     <Image
       src="/doctorcv-logo.svg"
       alt=""
-      width={84}
+      width={96}
       height={64}
       loading="eager"
       className={cn("h-7 w-auto shrink-0", className)}

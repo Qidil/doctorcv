@@ -35,6 +35,10 @@ describe.each([
     expect(svg).toMatch(/^<svg [^>]*xmlns="http:\/\/www\.w3\.org\/2000\/svg"/);
     expect(svg).toMatch(/viewBox="0 0 \d+ \d+"/);
   });
+  it("uses the expected web-safe vector bounds", () => {
+    expect(svg).toMatch(/viewBox="0 0 48000 32000"/);
+    expect(svg).not.toMatch(/CorelDRAW|xlink:|xodm:/i);
+  });
 
   it("draws the letters as paths, so no font is needed", () => {
     expect(svg).not.toMatch(/<text[\s>]/i);
